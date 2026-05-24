@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Encontrar Número Primo</title>
+</head>
+
+<body class="w-full mx-auto bg-linear-to-r from-cyan-300 to-cyan-200 font-sans">
+
+    <header class="w-full border-4 rounded-2xl border-cyan-700 border-dashed mt-2 px-4 py-4 bg-linear-to-r from-cyan-600 to-cyan-100 mx-auto sm:w-full sm:border-6 sm:py-5 md:w-full md:border-8 md:py-6 lg:w-full lg:max-w-[900px] lg:ml-14 lg:mr-20 lg:py-7 xl:w-full xl:max-w-[1100px] xl:py-8 2xl:max-w-[1600px] 2xl:ml-auto 2xl:mr-auto 2xl:py-10">
+        <h1 class="text-center pb-1 text-cyan-900 font-bold leading-tight text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl 2xl:text-6xl"> 
+            ENCONTRAR NÚMERO PRIMO
+        </h1>
+    </header>
+
+    <main class="max-w-[1920px] mx-auto px-4 pb-12 w-full sm:w-full md:w-full lg:w-full xl:w-full">
+
+        <details class="mt-8 mb-8 rounded-2xl bg-cyan-50 border border-cyan-200 sm:mt-10 sm:mb-10 md:mt-12 md:mb-12 lg:mt-14 lg:mb-14 xl:mt-16 xl:mb-16">
+            <summary class="bg-linear-to-r from-cyan-800 to-cyan-600 rounded-2xl text-white p-3 font-bold cursor-pointer transition-all focus:outline-none text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl">
+                Ejercicio 8.1. Encontrar número primo
+            </summary>
+            <p class="p-4 text-cyan-900 leading-relaxed text-sm sm:text-base md:text-md lg:text-lg xl:text-xl">
+                Crea un programa que revise los números en un array hasta que encuentre el primer número primo del mismo.
+                Aprovecha la función número primo que has desarrollado en el ejercicio anterior. <br>
+                <strong>Pista:</strong> hacer con do-while. 
+            </p>
+        </details>
+
+        <div class="flex flex-col items-center gap-8 mt-4 sm:gap-10 md:gap-12 lg:gap-14 xl:gap-16">
+
+            <div class="flex flex-col items-center gap-5 border-2 rounded-2xl bg-cyan-600 border-cyan-700 shadow-sm w-full p-5 md:w-11/12 md:p-6 xl:p-8 2xl:w-full 2xl:max-w-[1600px] 2xl:p-8">
+                
+                <h2 class="text-center text-white font-bold leading-tight text-xl sm:text-2xl md:text-3xl lg:text-3xl xl:text-4xl 2xl:text-5xl mb-2">
+                    ENCONTRAR EL NÚMERO PRIMO
+                </h2>
+
+                <div class="flex flex-col items-center gap-4 w-full mt-2 sm:flex-row sm:justify-between sm:gap-6">
+                    
+                    <button class="border-2 rounded-3xl border-cyan-700 text-white font-bold bg-cyan-700 cursor-pointer transition-all duration-300 ease-in-out hover:bg-green-600 hover:border-green-700 hover:scale-105 hover:shadow-xl hover:shadow-green-800/50 active:scale-95 shadow-sm px-6 py-2.5 w-auto sm:w-auto text-xs sm:text-sm md:text-base lg:text-sm lg:px-5 xl:text-sm xl:px-5 2xl:text-2xl 2xl:px-8 2xl:py-3" 
+                            type="button" onclick="buscarPrimo()">
+                        Mostrar número primo
+                    </button>
+
+                    <p class="text-cyan-950 font-extrabold bg-cyan-100/80 border-2 border-dashed border-cyan-700 rounded-2xl p-3 min-h-[3rem] flex items-center justify-center text-center w-full text-sm sm:text-base md:text-lg lg:text-left lg:flex-1 lg:justify-start lg:text-base xl:text-base 2xl:text-2xl" id="resultado"></p>
+                    
+                </div>
+
+            </div>
+            
+            <div class="w-full px-4 flex flex-col sm:flex-row items-center justify-center gap-6 sm:w-11/12 md:w-4/5 lg:w-2/3 xl:w-full xl:max-w-[800px]">
+                <img class="w-full max-w-[280px] h-auto object-contain rounded-2xl drop-shadow-lg border-2 border-dashed border-cyan-700 bg-white/20 p-2 2xl:max-w-[340px]" src="imagenes/primos.webp" alt="imagen de una calculadora"/>
+                <img class="w-2/3 max-w-[180px] sm:w-1/3 h-auto object-contain rounded-2xl drop-shadow-md border-2 border-dashed border-cyan-700 bg-white/20 p-2 2xl:max-w-[220px]" src="imagenes/primosdos.png" alt="imagen de números"/>
+            </div>
+
+        </div>
+      
+    </main>
+
+    <script src="js/primo.js"></script>
+
+</body>
+
+</html>
